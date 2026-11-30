@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SEG2505 Labo 10</string>
+    <string name="hello">Bonjour SEG2505 – CI/CD avec CircleCI !</string>
+</resources>
